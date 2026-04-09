@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Bestie</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }/* Glitter Effect */
+.glitter {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 50%;
+  top: -10px;
+  animation: fall 6s linear infinite;
+}
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+header {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  padding: 25px;
+  font-size: 35px;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.photo-section {
+  margin-top: 25px;
+}
+.bestie-pic {
+  width: 85%;
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  animation: fadeIn 1.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);} 
+  to { opacity: 1; transform: translateY(0);} 
+}
+
+.container {
+  margin-top: 30px;
+}
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  width: 85%;
+  max-width: 450px;
+  margin: auto;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+h2 { color: #ff4f81; font-size: 28px; }
+
+p { font-size: 18px; color: #444; }
+
+.emoji { font-size: 40px; margin: 10px; }
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #ff4f81;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover { background: #e63c70; }
+
+/* Message From You */
+.message-box {
+  margin-top: 30px;
+  background: #fff5f7;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.message-box h3 {
+  color: #ff4f81;
+  margin-bottom: 10px;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  font-size: 16px;
+  color: #333;
+}
+
+  </style>
+</head>
+<body>  <!-- Glitter Elements -->  <script>
+    for(let i=0;i<40;i++){
+      let g=document.createElement('div');
+      g.className='glitter';
+      g.style.left=Math.random()*100+'vw';
+      g.style.animationDelay=Math.random()*5+'s';
+      g.style.opacity=Math.random();
+      document.body.appendChild(g);
+    }
+  </script>  <!-- Birthday Header -->  <header>🎉 Happy Birthday Bestie 🎉</header>  <!-- Bestie Photo Section -->  <div class="photo-section">
+    <img src="bestie-photo.jpg" alt="Bestie Photo" class="bestie-pic" />
+  </div>  <!-- Birthday Wishes Card -->  <div class="container">
+    <div class="card">
+      <div class="emoji">🎂✨💖</div>
+      <h2>Happy Birthday!</h2>
+      <p>You are truly one of the nicest and kindest people. I hope your day is filled with smiles, surprises and lots of happiness!</p>
+      <button onclick="alert('Wishing you the happiest birthday ever! 🎉')">Click for a Wish</button>
+    </div>
+  </div>  <!-- Your Personal Message -->  <div class="message-box">
+    <h3>A Special Message For You 💌</h3>
+    <p>Dear Bestie,<br>
+    On your special day, I just want to say thank you for always being the most genuine and warm-hearted person. You make everyone's life brighter just by being in it. Stay happy, stay blessed, and keep shining like you always do.</p>
+  </div>  <!-- Background Music -->  <audio autoplay loop>
+    <source src="birthday-music.mp3" type="audio/mpeg">
+  </audio>  <!-- Footer -->  <footer>Made with ❤️ specially for you</footer></body>
+</html>
